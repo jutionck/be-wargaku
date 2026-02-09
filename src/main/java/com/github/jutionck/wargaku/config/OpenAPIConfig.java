@@ -12,11 +12,11 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 @OpenAPIDefinition(
         info = @Info(
-                title = "AI CV Evaluator API",
+                title = "WargaKu API",
                 version = "1.0",
                 contact = @Contact(
                         name = "Jution Candra Kirana",
-                        url = "https://github.com/jutionck"
+                        url = "https://github.com/jutionck/be-wargaku"
                 )
         ),
         security = @SecurityRequirement(name = "bearerAuth")

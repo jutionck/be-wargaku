@@ -35,5 +35,4 @@ build/
 .mvn
 .mvnw.cmd
 mvnw
-BRD.md
 .gitattributes

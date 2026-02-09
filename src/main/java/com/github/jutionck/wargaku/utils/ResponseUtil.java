@@ -53,6 +53,13 @@ public class ResponseUtil {
         return ResponseEntity.status(httpStatus).body(response);
     }
 
+    public static <T> ResponseEntity<ApiResponse<List<T>>> buildPageResponse(
+            HttpStatus httpStatus,
+            String message,
+            Page<T> page) {
+        return buildPagedResponse(httpStatus, message, page);
+    }
+
     public static ResponseEntity<ErrorResponse> buildErrorResponse(
             HttpStatus httpStatus,
             String message,
